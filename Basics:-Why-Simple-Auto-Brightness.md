@@ -15,3 +15,5 @@ If Android's Adaptive Brightness works well for you, you probably don't need thi
 If another auto-brightness app from the Play Store works well for you, you probably don't need this app, either!  I suggest trying [Lux](https://play.google.com/store/apps/details?id=com.vito.lux) or [Lux Lite](https://play.google.com/store/apps/details?id=com.vitocassisi.luxlite).  If one of those works for you, then great!
 
 But if none of those solutions are working for you, give this app a try.  It is a far simpler solution than most other auto-brightness systems.
+
+Simple and reliable.
