@@ -4,13 +4,15 @@ The basic way to use Simple Auto Brightness is:
 
 But once in a while, the screen might be a little too dim or too bright. Here is the procedure for dealing with that--simple and easy:
 
-1. Put Simple Auto Brightness on your Home Screen AND/OR [set it up as a Quick Settings Tile.](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Quick-Settings-Tile)
+**1. Put Simple Auto Brightness on your Home Screen AND/OR [set it up as a Quick Settings Tile.]**(https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Quick-Settings-Tile)
 
-2. Start Simple Auto Brightness via the app icon or Quick Setting
+**2. Start Simple Auto Brightness** via the app icon or Quick Setting
 
-3. Tap the slider to set your brightness. As soon as you tap, the app closes and the screen adjusts.
+**3. Tap the slider to set your brightness.** As soon as you tap, the app closes and the screen adjusts.
 
-4. If you're always setting your brightness towards one end or the other, or if it won't go bright/dim enough, go to the Settings Page and [adjust the Master Brightness Level](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Master-Brightness-Adjust).
+4. If you're always setting your brightness towards one end or the other, or if it won't go bright/dim enough, g**o to the Settings Page** and [adjust the Master Brightness Level](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Master-Brightness-Adjust).
+
+5. If your screen is a bit too dim or light, **trying shaking it to reset the brightness.** TIP: While shaking, aim it towards something bright or dark to make it go a little brighter or darker. [More on using shake gestures here](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Shake-gestures-to-re-read-levels-or-cycle-brightness-levels).
 
 ## Here is what it looks like in screen shots, using the Quick Settings method:
 
