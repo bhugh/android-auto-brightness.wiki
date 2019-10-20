@@ -8,11 +8,13 @@ With the shake gesture, you can usually solve too bright or too dim screen with 
 
 <img src=https://user-images.githubusercontent.com/2321668/67156704-e97a8a00-f2e7-11e9-96b1-891cf661b55a.png width=150>
 
+##Shake details: How to shake, how to select a shake function
+
 To activate the shake gesture, just hold the device in your hand and shake it a few times, as though shaking someone's hand.
 
-To select a function on the Settings Page, just tap the current Shake setting and a list of the three options will pop up.
+To select a Shake function on the Settings Page, just tap the current Shake setting and a list of the three options will pop up.
 
-## Shake to Re-read brightness level
+## Shake Re-read: Shake to Re-read brightness level
 
 This is the default setting and the setting I prefer.
 
@@ -26,7 +28,7 @@ If the screen is too light, aim it at a dark area and shake.  A shadow or shaded
 
 Ambient light sensors tend to be quite directional.  They usually face out from the screen towards the user--aimed more or less like the selfie camera.  So anything in that line of sight affects the light levels a lot--and anything out of it affects them not at all.
 
-## Shake to cycle low-medium-high brightness levels
+## Shake Change: Shake to cycle low-medium-high brightness levels
 
 If you have selected this option, each time you shake you will cycle between low, medium, and high brightness.
 
@@ -38,7 +40,7 @@ This is handy because you can simply shake the device a time or two and--usually
 
 I have turned the shake detection levels as low as possible, but on my devices I still find the shake happens quite a bit when I didn't intend it.  This may vary considerably by device.
 
-## [OFF]: Disable shake action
+## Shake [OFF]: Disable shake action
 
 If you choose the [OFF] setting the shake gesture will be disabled.
 
