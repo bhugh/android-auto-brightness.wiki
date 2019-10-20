@@ -12,6 +12,8 @@ By default, the brightness updates every 30 seconds.  You can use the number sel
 
 Keep in mind that the light level is monitored regularly, but it will only change as needed. The brightness algorithm avoids needless small changes in brightness as the constant changes in brightness level are annoying to the user.
 
+So, just for example, if you set your update frequency to 5 seconds, you probably will not see brightness updates every 5 seconds.  The app is checking the ambient light and display brightness level every 5 seconds, but unless there is at least a moderate change in brightness required, the level will remain unchanged.
+
 ## Minimum Brightness Level
 
 A minimum brightness level of 1 is sufficient for most devices.
