@@ -45,3 +45,8 @@ Now you can can swipe down once, tap the Quick Tile, tap the Simple Auto Brightn
 **#2. Tap the Quick Settings Tile:**
 
 ![simple-auto-brightness-quick-settings-tile-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67153944-6a219200-f2b8-11e9-8940-69335157f175.png)
+
+**#3. Tap the slider to adjust your brightness:**
+
+![sab-main-screen-adjust-brightness-tap](https://user-images.githubusercontent.com/2321668/67154367-96d9a780-f2c0-11e9-8549-34e417699e68.png)
+
