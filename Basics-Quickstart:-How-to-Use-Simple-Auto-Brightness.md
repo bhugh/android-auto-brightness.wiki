@@ -1,6 +1,4 @@
-The basic way to use Simple Auto Brightness is:
-
-* Once Simple Auto Brightness is installed, it adjusts your display whenever the screen is on and generally keeps the brightness level about right.
+The basic way to use Simple Auto Brightness is start it and forget it.
 
 But once in a while, the screen might be a little too dim or too bright. Here is the procedure for dealing with that--simple and easy:
 
@@ -14,7 +12,7 @@ But once in a while, the screen might be a little too dim or too bright. Here is
 
 **5. If your screen is a bit too dim or light, trying shaking it to reset the brightness.** TIP: While shaking, aim it towards something bright or dark to make it go a little brighter or darker. [More on shake gestures here](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Shake-gestures-to-re-read-levels-or-cycle-brightness-levels).
 
-## Here is what it looks like in screen shots, using the Quick Settings method:
+## Here is what it looks like in screen shots:
 
 **#1. Swipe down from the top of the screen:**
 
