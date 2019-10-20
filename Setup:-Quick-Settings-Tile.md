@@ -8,9 +8,13 @@ You just swipe down from the top of your screen, tap the Quick Settings Tile, th
 
 **1. Start Simple Auto Brightness and go to the Settings Page**
 
+![sab-main-screen-settings-arrow](https://user-images.githubusercontent.com/2321668/67154178-2aa97480-f2bd-11e9-8b06-897e5e368d6c.png)
+
+**2. Tap "Set Up Quick Settings Tile"**.
+
 ![simple-auto-brightness-quick-settings-tile-settings-page-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67154073-dd2c0800-f2ba-11e9-8cef-55c92c27bbc5.png)
 
-**2. Tap "Set Up Quick Settings Tile"**. That creates the tile, but now you must manually place it where you want it.
+Now the tile is created, but you must manually place it where you want it.
 
 **3. Edit your Quick Settings Tiles.**  In Android 9, you do this by swiping down from the top of the screen twice, then tapping the small pencil:
 
