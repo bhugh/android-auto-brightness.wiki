@@ -1,6 +1,6 @@
 On the settings page, you can choose three possible functions for the shake gesture:
 
-* **Re-read:** Re-read the sensors and recalculate brightness settings at the currently set levesl(default)
+* **Re-read:** Re-read the sensors and recalculate brightness settings at the currently set levels (default)
 * **Change:** Cycle through low-medium-high brightness levels
 * **[Off]**
 
