@@ -2,7 +2,7 @@ When first setting up Simple Auto Brightness, it can be very helpful to have fre
 
 You can adjust all of these feedback systems on the Settings page:
 
-![sab-settings-screen-notifications-toast-beeps](https://user-images.githubusercontent.com/2321668/67154899-14091a80-f2c9-11e9-8ad4-6c5073aa89a9.png)
+![sab-settings-screen-notifications-toast-beeps](https://user-images.githubusercontent.com/2321668/67154899-14091a80-f2c9-11e9-8ad4-6c5073aa89a9.png  =75x)
 
 ## Notifications
 When notifications are selected, a notification will pop up whenever the screen brightness level is changed.
