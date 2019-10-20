@@ -2,11 +2,14 @@ The basic way to use Simple Auto Brightness is:
 
 * Once Simple Auto Brightness is installed, it adjusts your display whenever the screen is on and generally keeps the brightness level about right.
 
-But once in a while it might be a little too dim or too bright. Here is the procedure for dealing with that--simple and easy:
+But once in a while, the screen might be a little too dim or too bright. Here is the procedure for dealing with that--simple and easy:
 
 1. Put Simple Auto Brightness on your Home Screen AND/OR set it up as a Quick Settings Tile.
+
 2. Start Simple Auto Brightness via the app icon or Quick Setting
-3. Tap the slider to set your brightness
+
+3. Tap the slider to set your brightness. As soon as you tap, the app closes and the screen adjusts.
+
 4. If you're always setting your screen towards one end or the other, or if it won't go bright/dim enough, go to the Settings Page and adjust the Master Brightness Level.
 
 ## Here is what it looks like in screen shots, using the Quick Settings method:
