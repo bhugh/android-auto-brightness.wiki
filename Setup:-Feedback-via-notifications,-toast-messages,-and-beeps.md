@@ -2,7 +2,7 @@ When first setting up Simple Auto Brightness, it can be very helpful to have fre
 
 You can adjust all of these feedback systems on the Settings page:
 
-<img src="https://user-images.githubusercontent.com/2321668/67154899-14091a80-f2c9-11e9-8ad4-6c5073aa89a9.png" width=75>
+<img align=center src="https://user-images.githubusercontent.com/2321668/67154899-14091a80-f2c9-11e9-8ad4-6c5073aa89a9.png" width=75>
 
 ## Notifications
 When notifications are selected, a notification will pop up whenever the screen brightness level is changed.
@@ -11,7 +11,7 @@ Notifications appear at the top of your screen.  They can be read later by swipi
 
 Brightness Change Alert Notifications look like this:
 
-![sab-notification-sample-crop](https://user-images.githubusercontent.com/2321668/67156419-cfd74380-f2e3-11e9-9992-da182f074ab5.png)
+<img align=center src=https://user-images.githubusercontent.com/2321668/67156419-cfd74380-f2e3-11e9-9992-da182f074ab5.png width=250>
 
 (See below for an explanation of Ambient Light Level & Screen Brightness.)
 
