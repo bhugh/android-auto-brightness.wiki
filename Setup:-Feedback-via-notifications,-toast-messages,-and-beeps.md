@@ -9,18 +9,15 @@ When notifications are selected, a notification will pop up whenever the screen 
 
 Notifications appear at the top of your screen.  They can be read later by swiping down from the top of your screen.
 
-Note that it is possible for users to turn notifications off for an app or for certain categories of notifications.  If you have disabled all notifications for Simple Auto Brightness, or if you have disabled the notification category "Display Brightness - brightness change alert" then you won't see the notifications!
-
-Go to Android Settings/Apps/Simple Auto Brightness/Notifications to view or change your notifications settings for this app.
-
 Brightness Change Alert Notifications look like this:
 
-> Ambient Light Level: 2304
-> Screen Brightness: 135
+![sab-notification-sample-crop](https://user-images.githubusercontent.com/2321668/67156419-cfd74380-f2e3-11e9-9992-da182f074ab5.png)
 
 (See below for an explanation of Ambient Light Level & Screen Brightness.)
 
-Note that the notification will display _only if the screen's brightness level was changed_. If the SAB runs but finds no change in the brightness level was needed, it simply exits the routine.  No display or notification is given in this case.
+Note that the notification will display _only if the screen's brightness level was changed_. 
+
+Note that you can turn off notifications from any app.  If you're not getting notifications, that might be why.
 
 ## Toast Messages
 
@@ -28,7 +25,7 @@ Toast messages are the small information messages that pop on on the bottom of y
 
 Toast messages have the same information as notifications but in an abbreviated format:
 
->Scr: 135 Amb: 2304
+![sab-toast-sample](https://user-images.githubusercontent.com/2321668/67156213-58081980-f2e1-11e9-9c11-bdce588cfb14.png)
 
 (See below for an explanation of Ambient Light Level & Screen Brightness.)
 
@@ -42,19 +39,19 @@ The beeps are--by design!--quite soft, so you may need to be quite close to your
 
 Note that there are high, medium, and low beeps which are used to indicate high, medium and low brightness settings in some situations--such as when using the shake gesture to cycle among low, medium, and high brightness settings.
 
-Like Toast Messages, I generally turn beeps on when first calibrating a device, but then turn them off as soon as possible.
+Like Toast Messages, I generally turn beeps on when first calibrating a device, but then turn them off as soon as everything seems to be working.
 
-## About Ambient Light Level and Screen Brightness Level
+# For the curious: About Ambient Light Level and Screen Brightness Level
 
-### Ambient Light Level
+## Ambient Light Level
 
-Ambient light level is from your device's ambient light detector.  The values range 0-32767.  
+The Ambient light level value comes from your device's ambient light detector.  The values range 0-32767.  
 
-This value ha a [logarithmic scale](https://en.wikipedia.org/wiki/Logarithmic_scale)--meaning that small changes on the low end of the range are very, very meaningful.  Whereas very large changes at the top end of the range are nearly meaningless.
+This value has a [logarithmic scale](https://en.wikipedia.org/wiki/Logarithmic_scale)--meaning that small changes on the low end of the range are very, very meaningful.  Whereas very large changes at the top end of the range are nearly meaningless.
 
 Just for example, on the low end, the difference between a value of 15 and 200 is quite large.  Whereas on the high end, the difference between a value of 20,000 and 32,000 can barely be discerned.
 
-### Screen Brightness Level
+## Screen Brightness Level
 
 Screen brightness ranges from 0 to 255.
 
@@ -62,9 +59,9 @@ On most devices, a value of 0 gives a completely black screen.  On some devices,
 
 Like the Ambient light level, the Screen Brightness Level is a logarithmic type scale. 
 
-Again that means that the difference between values of 0, 1, 2, and (say) 10 are very, very noticeable and large.  By contrast, there is a barely noticeable difference between screen brightness (say) 200 and 255.
+Again that means that the difference between values of 0, 1, 2, and (say) 10 are very, very noticeable and large.  By contrast, there is a barely noticeable difference between screen brightness 200 and 255.
 
-### Relation between Ambient Light and Screen Brightness Levels
+## Relation between Ambient Light and Screen Brightness Levels
 
 Though both Ambient Light and Screen Brightness Levels are logarithmic type values, unfortunately converting ambient light to screen brightness is not as simple as scaling Ambient Light Level to Screen Brightness Level and there you go.
 
