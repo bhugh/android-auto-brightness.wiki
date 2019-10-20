@@ -22,9 +22,11 @@ Now the tile is created, but you must manually place it where you want it.
 
 ![quick-settings-tile-pencil-screen-arrow](https://user-images.githubusercontent.com/2321668/67154071-d7cebd80-f2ba-11e9-86d9-e61c53ec096b.png)
 
-**4. Scroll down to find the Simple Auto Brightness Quick Settings Tile:**
+**4. Scroll down to find the Simple Auto Brightness Quick Settings Tile.** It will look something like this:
 
-**5. Long-press the Quick Settings Tile to drag it up and place it where you want it.** I access the brightness setting quite often, so I place it at the very top of my Quick Tiles.
+![simple-auto-brightness-quick-settings-tile-drag-tile-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67154072-db624480-f2ba-11e9-83ab-ec70be89245e.png)
+
+**5. Long-press the Quick Settings Tile to drag it up and place it where you want it.** I access the brightness setting quite often, so I place it at the very top of my Quick Tiles. When placed it will look like this:
 
 ![quick-tile-save-arrow](https://user-images.githubusercontent.com/2321668/67154151-7ad40700-f2bc-11e9-95d6-b022094c9156.png)
 
