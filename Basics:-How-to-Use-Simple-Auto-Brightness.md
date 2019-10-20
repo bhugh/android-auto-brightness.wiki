@@ -10,7 +10,7 @@ But once in a while, the screen might be a little too dim or too bright. Here is
 
 3. Tap the slider to set your brightness. As soon as you tap, the app closes and the screen adjusts.
 
-4. If you're always setting your screen towards one end or the other, or if it won't go bright/dim enough, go to the Settings Page and [adjust the Master Brightness Level](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Master-Brightness-Adjust).
+4. If you're always setting your brightness towards one end or the other, or if it won't go bright/dim enough, go to the Settings Page and [adjust the Master Brightness Level](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Master-Brightness-Adjust).
 
 ## Here is what it looks like in screen shots, using the Quick Settings method:
 
