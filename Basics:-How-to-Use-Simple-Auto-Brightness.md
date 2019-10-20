@@ -26,4 +26,6 @@ But once in a while, the screen might be a little too dim or too bright. Here is
 
 ![sab-main-screen-adjust-brightness-tap](https://user-images.githubusercontent.com/2321668/67154367-96d9a780-f2c0-11e9-8549-34e417699e68.png)
 
+**#4. The Slider closes automatically and adjusts the screen brightness.**
+
 Swipe-tap-tap and your brightness is just where you want it.
