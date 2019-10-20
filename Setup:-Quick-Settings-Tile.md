@@ -1,0 +1,27 @@
+Running Simple Auto Brightness via a Quick Settings Tile is the easiest way to run the app and control your screen brightness.
+
+![simple-auto-brightness-quick-settings-tile-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67153944-6a219200-f2b8-11e9-8940-69335157f175.png)
+
+You just swipe down from the top of your screen, tap the Quick Settings Tile, then tap the slider to set your brightness.
+
+## SET UP A QUICK SETTINGS TILE
+
+**1. Start Simple Auto Brightness and go to the Settings Page**
+
+![simple-auto-brightness-quick-settings-tile-settings-page-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67154073-dd2c0800-f2ba-11e9-8cef-55c92c27bbc5.png)
+
+**2. Tap "Set Up Quick Settings Tile"**. That creates the tile, but now you must manually place it where you want it.
+
+**3. Edit your Quick Settings Tiles.**  In Android 9, you do this by swiping down from the top of the screen twice, then tapping the small pencil:
+
+![quick-settings-tile-pencil-screen-arrow](https://user-images.githubusercontent.com/2321668/67154071-d7cebd80-f2ba-11e9-86d9-e61c53ec096b.png)
+
+**4. Scroll down to find the Simple Auto Brightness Quick Settings Tile:**
+
+**5. Long-press the Quick Settings Tile to drag it up and place it where you want it.** I access the brightness setting quite often, so I place it at the very top of my Quick Tiles.
+
+![quick-tile-save-arrow](https://user-images.githubusercontent.com/2321668/67154151-7ad40700-f2bc-11e9-95d6-b022094c9156.png)
+
+**6. Press the back arrow to save the new Quick Tile configuration.**
+
+Now you can can swipe down once, tap the Quick Tile, tap the Simple Auto Brightness Slider, and you're done.
