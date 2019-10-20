@@ -25,7 +25,7 @@ Toast messages are the small information messages that pop on on the bottom of y
 
 Toast messages have the same information as notifications but in an abbreviated format:
 
-![sab-toast-sample](https://user-images.githubusercontent.com/2321668/67156213-58081980-f2e1-11e9-9c11-bdce588cfb14.png)
+<img src=https://user-images.githubusercontent.com/2321668/67156213-58081980-f2e1-11e9-9c11-bdce588cfb14.png width=100>
 
 (See below for an explanation of Ambient Light Level & Screen Brightness.)
 
