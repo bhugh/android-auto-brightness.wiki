@@ -29,11 +29,15 @@ Toast messages have the same information as notifications but in an abbreviated 
 
 (See below for an explanation of Ambient Light Level & Screen Brightness.)
 
+Like Notifications, Toast Messages display _only if the brightness level has changed_. As long as the brightness level remains unchanged, you will see no message.
+
 Generally I turn Toast Messages on until I am satisfied with my settings.  When I'm satisfied and everything is working well, I turn them off.
 
 ## Beeps
 
 If you turn beeps on, you will get audible feedback when brightness levels change automatically, when you change them manually, and when you change settings on the Settings page.
+
+Like Notifications and Toast Messages, _beeps will only happen when the brightness level changes_. Just for example, it is typical for the app to sample the ambient brightness 10X per minute but actually only change the brightness level 1X per minute.
 
 The beeps are--by design!--quite soft, so you may need to be quite close to your device, or use headphones, to hear them clearly.  
 
@@ -65,13 +69,13 @@ Again that means that the difference between values of 0, 1, 2, and (say) 10 are
 
 Though both Ambient Light and Screen Brightness Levels are logarithmic type values, unfortunately converting ambient light to screen brightness is not as simple as scaling Ambient Light Level to Screen Brightness Level and there you go.
 
-Simple Auto Brightness currently uses a formula similar to f(x)=x^-4, with many adjustments added to it, to convert between the two light levels.
+Simple Auto Brightness currently uses a formula similar to f(x)=x^-4, with many adjustments added to it, to convert between the two light levels.  If you want to see the formula--or perhaps change it to better accommodate your device, look in the Tasker code, Task "Display Brightness Adjust".  The main formula is around line 33, though many nearby lines contribute to the final result in various ways.
 
-It is worth remembering that converting directly from ambient light levels to screen brightness is an inherently flawed method--even given perfect sensors and perfect control over screen brightness.  The simple reason is that ambient light sensor detect light from one direction only--not necessarily the direction you are looking.  It can't take into consideration glare or backlighting. It doesn't take into consideration screen contents--there is a lot of difference between a pure white screen and a nearly black screen, even at the same screen brightness level.
+It is worth remembering that converting directly from ambient light levels to screen brightness is an inherently flawed method--even given perfect sensors and perfect control over screen brightness.  The simple reason is that ambient light sensor detects light from one direction only--not necessarily the direction you are looking. If the light detector is facing it a light, it will give a higher value--even though the light level behind the device, not in front of it, is often more relevant to the screen brightness needed.  It can't take into consideration glare or backlighting. It doesn't take into consideration screen contents--there is a lot of difference between a pure white screen and a nearly black screen, even at the same screen brightness level.
 
 Google tries to solve this difficult but ultimately unsolvable problem using advanced machine learning.
 
-I prefer to just pull up the brightness and adjust it a little every once in a while.
+I prefer to just pull up the brightness slider and adjust it a little every once in a while.
 
 Machine learning can guess what I might like--and maybe get it right some of the time. But I always know what I like.
 
