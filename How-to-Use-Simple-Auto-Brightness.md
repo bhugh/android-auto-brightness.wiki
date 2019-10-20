@@ -4,7 +4,7 @@ The basic way to use Simple Auto Brightness is:
 
 But once in a while, the screen might be a little too dim or too bright. Here is the procedure for dealing with that--simple and easy:
 
-1. Put Simple Auto Brightness on your Home Screen AND/OR set it up as a Quick Settings Tile.
+1. Put Simple Auto Brightness on your Home Screen AND/OR [set it up as a Quick Settings Tile.](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Quick-Settings-Tile)
 
 2. Start Simple Auto Brightness via the app icon or Quick Setting
 
