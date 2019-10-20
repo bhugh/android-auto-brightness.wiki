@@ -6,7 +6,7 @@ On the settings page, you can choose three possible functions for the shake gest
 
 With the shake gesture, you can usually solve too bright or too dim screen problems with a quick shake.
 
-<img src=https://user-images.githubusercontent.com/2321668/67156704-e97a8a00-f2e7-11e9-96b1-891cf661b55a.png width=80>
+<img src=https://user-images.githubusercontent.com/2321668/67157127-6fe59a80-f2ed-11e9-9391-9ad86f36d438.png width=80>
 
 ## Shake details: How to shake, how to select a shake function
 
