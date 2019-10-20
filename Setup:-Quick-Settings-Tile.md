@@ -28,13 +28,13 @@ Now the tile is created, but you must manually place it where you want it.
 
 ![simple-auto-brightness-quick-settings-tile-drag-tile-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67154072-db624480-f2ba-11e9-83ab-ec70be89245e.png)
 
-**5. Long-press the Quick Settings Tile to drag it up and place it where you want it.** I access the brightness setting quite often, so I place it at the very top of my Quick Tiles. When placed it will look like this:
+**5. Long-press the Quick Settings Tile to drag it up and place it where you want it.** I access the brightness setting quite often, so I place it at the very top of my Quick Tiles. When placed it will look like this (large arrow):
 
 ![quick-tile-save-arrow](https://user-images.githubusercontent.com/2321668/67154151-7ad40700-f2bc-11e9-95d6-b022094c9156.png)
 
-**6. Press the back arrow to save the new Quick Tile configuration.**
+**6. Press the back arrow to save the new Quick Tile configuration (small arrow).**
 
-Now you can can swipe down once, tap the Quick Tile, tap the Simple Auto Brightness Slider, and you're done.
+That's it! You're Quick Settings Tile is in place and ready to use.
 
 ## HOW TO USE QUICK SETTINGS TILE
 
@@ -49,4 +49,6 @@ Now you can can swipe down once, tap the Quick Tile, tap the Simple Auto Brightn
 **#3. Tap the slider to adjust your brightness:**
 
 ![sab-main-screen-adjust-brightness-tap](https://user-images.githubusercontent.com/2321668/67154367-96d9a780-f2c0-11e9-8549-34e417699e68.png)
+
+Swipe-tap-tap and your brightness is just where you want it.
 
