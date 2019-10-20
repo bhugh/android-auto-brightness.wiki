@@ -1,0 +1,22 @@
+The basic way to use Simple Auto Brightness is:
+
+1. Put Simple Auto Brightness on your Home Screen OR set it up as a Quick Settings Tile.
+2. Start Simple Auto Brightness via the app icon or Quick Setting
+3. Tap the slider to set your brightness
+4. If you're always setting your screen towards one end or the other, or if it won't go bright/dim enough, go to the Settings Page and adjust the Master Brightness Level.
+
+Here is what it looks like in screen shots, using the Quick Settings method:
+
+**#1. Swipe down from the top of the screen:**
+
+![swipe-down-arrow-words](https://user-images.githubusercontent.com/2321668/67154265-d7d0bc80-f2be-11e9-9dc7-7876d9698b76.png)
+
+**#2. Tap the Quick Settings Tile:**
+
+![simple-auto-brightness-quick-settings-tile-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67153944-6a219200-f2b8-11e9-8940-69335157f175.png)
+
+**#3. Tap the slider to adjust your brightness:**
+
+![sab-main-screen-adjust-brightness-tap](https://user-images.githubusercontent.com/2321668/67154367-96d9a780-f2c0-11e9-8549-34e417699e68.png)
+
+Swipe-tap-tap and your brightness is just where you want it.
