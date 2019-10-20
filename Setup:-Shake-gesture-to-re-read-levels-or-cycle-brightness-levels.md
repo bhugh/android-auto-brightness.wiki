@@ -6,7 +6,7 @@ On the settings page, you can choose three possible functions for the shake gest
 
 With the shake gesture, you can usually solve too bright or too dim screen with a quick shake.
 
-<img src=https://user-images.githubusercontent.com/2321668/67156704-e97a8a00-f2e7-11e9-96b1-891cf661b55a.png) width=250>
+<img src=https://user-images.githubusercontent.com/2321668/67156704-e97a8a00-f2e7-11e9-96b1-891cf661b55a.png width=250>
 
 To activate the shake gesture, just hold the device in your hand and shake it a few times, as though shaking someone's hand.
 
