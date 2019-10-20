@@ -8,7 +8,7 @@ With the shake gesture, you can usually solve too bright or too dim screen with 
 
 <img src=https://user-images.githubusercontent.com/2321668/67156704-e97a8a00-f2e7-11e9-96b1-891cf661b55a.png width=100>
 
-##Shake details: How to shake, how to select a shake function
+## Shake details: How to shake, how to select a shake function
 
 To activate the shake gesture, just hold the device in your hand and shake it a few times, as though shaking someone's hand.
 
@@ -20,7 +20,7 @@ This is the default setting and the setting I prefer.
 
 When you shake the device, it will simply re-read the current ambient light level and make any adjustments to screen brightness necessary according to your current brightness level settings.
 
-###TIP: Aim and shake
+### TIP: Aim and shake
 
 If the screen is too dark, aim the device at a light source and shake it.  Even a better-lit end of the room, a computer monitor, the daytime sky or clouds, qualifies as a "light source".
 
