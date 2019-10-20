@@ -6,7 +6,7 @@ On the settings page, you can choose three possible functions for the shake gest
 
 With the shake gesture, you can usually solve too bright or too dim screen problems with a quick shake.
 
-<img src=https://user-images.githubusercontent.com/2321668/67156704-e97a8a00-f2e7-11e9-96b1-891cf661b55a.png width=100>
+<img src=https://user-images.githubusercontent.com/2321668/67156704-e97a8a00-f2e7-11e9-96b1-891cf661b55a.png width=80>
 
 ## Shake details: How to shake, how to select a shake function
 
@@ -27,6 +27,14 @@ When you shake the device, it will simply re-read the current ambient light leve
 **If the screen is too light, aim it at a dark area and shake.**  A shadow or shaded area works fine. Often I'll just turn the device towards my lap or towards the ground and shake it.
 
 Ambient light sensors tend to be quite directional.  They usually face out from the screen towards the user--aimed more or less like the selfie camera.  So anything in that line of sight affects the light levels a lot--and anything out of it affects them not at all.
+
+### TIP: Choose a slower update speed
+
+If your update speed is frequent, you will find tricks like dimming the screen by aiming at at dark area and shaking doesn't work very well--because the frequent auto-brightness updates will shift brightness levels back quickly to where the ambient light sensor thinks they should be.
+
+But if you [set the update frequency](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Update-frequency,-min-and-max-brightness) to, say, 60, 120, or even 300 seconds, then the light levels will only slowly return to their previous levels.
+
+The brightness algorithm implements smoothing, so it will only gradually move from any given level. If the [update frequency](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Update-frequency,-min-and-max-brightness) is slow, it will stay at the level you put it at for quite some time.
 
 ## Shake Change: Shake to cycle among low-medium-high brightness levels
 
