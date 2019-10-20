@@ -1,10 +1,12 @@
 Running Simple Auto Brightness via a Quick Settings Tile is the easiest way to run the app and control your screen brightness.
 
+You just swipe down from the top of your screen and tap the Quick Settings Tile, which looks like this:
+
 ![simple-auto-brightness-quick-settings-tile-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67153944-6a219200-f2b8-11e9-8940-69335157f175.png)
 
-You just swipe down from the top of your screen, tap the Quick Settings Tile, then tap the slider to set your brightness.
+Then tap the Simple Auto Brightness slider to set your brightness.
 
-## SET UP A QUICK SETTINGS TILE
+## HOW TO SET UP A QUICK SETTINGS TILE
 
 **1. Start Simple Auto Brightness and go to the Settings Page**
 
