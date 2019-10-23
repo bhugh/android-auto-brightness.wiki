@@ -57,7 +57,7 @@ Here is the wonky detailed explanation:
 
 > On the other hand, if the app never uses the permission--as Simple Auto Brightness does not--then it will never be actively requested and no harm done.  
 
-> The fact that a permission is even listed, however, makes many astute users to ask, Why?
+> The fact that a permission is even listed, however, makes many astute users ask, Why?
 
 > So there is the explanation for this app.  Not needed, never used, but can't be disabled by the app author until the Tasker author makes some changes.
 
