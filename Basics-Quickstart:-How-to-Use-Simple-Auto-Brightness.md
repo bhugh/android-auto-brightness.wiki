@@ -10,7 +10,7 @@ But once in a while, the screen might be a little too dim or too bright. Here is
 
 **4. If you're always setting your brightness towards one end or the other, or if it won't go bright/dim enough,** go to the Settings Page and [adjust the Master Brightness Level as needed](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Master-Brightness-Adjust).
 
-**5. If your screen is a bit too dim or light, trying shaking it to reset the brightness.** TIP: While shaking, _aim it towards something bright to make it go a little brighter_ or dark to make it darker. [More on shake gestures here](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Shake-gestures-to-re-read-levels-or-cycle-brightness-levels).
+**5. If your screen is a bit too dim or light, trying shaking it to reset the brightness.** TIP: While shaking, _aim it towards something bright to make it go a little brighter_ or _something dark to make it darker_. [More on shake gestures here](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Shake-gestures-to-re-read-levels-or-cycle-brightness-levels).
 
 ## Quickstart in 3 screenshots:
 
