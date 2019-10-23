@@ -4,7 +4,9 @@
 
 * **Storage** - needed to save & retrieve settings. If your settings are not being retained from session to session, check that this permission is enabled.
 
-* **Calendar** - this permission is not actually needed for app function. This app is made with Tasker, and the app uses a Tasker function that could request calendar access. So Tasker auto-includes the read/write Calendar permission and, unfortunately, the app author cannot remove the request for this permission. However, Display Brightness does not actually access the Calendar and you don't need to give it this permission at all. It will never actively ask for this permission but you will see it listed if you view the app in Android Settings.
+* **Calendar** - this permission is not actually needed for app function. So just don't grant this permission.
+
+Why is the permission listed when it is not really needed or used? Here is the wonky detailed explanation: > _This app is made with Tasker, and the app uses a Tasker function that could request calendar access. So Tasker auto-includes the read/write Calendar permission and, unfortunately, the app author cannot remove the request for this permission. However, Display Brightness does not actually access the Calendar and you don't need to give it this permission at all. It will never actively ask for this permission but you will see it listed if you view the app in Android Settings._
 
 ## HOW TO SET PERMISSIONS
 When you first install Simple Auto Brightness, some notifications should appear on your device, asking you to set the needed permissions.  You may need to swipe down from the top of your screen to make notifications appears.
