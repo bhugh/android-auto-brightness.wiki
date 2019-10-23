@@ -20,7 +20,7 @@ Usually that one Force Stop and re-start solves the problem permanently.
 
 This problem happens more often with older versions of Android--5.0 or 5.1.  See more information below.
 
-# 1. I'm using Android 5.0 or 5.1
+# 2. I'm using Android 5.0 or 5.1
 
 Granting the "Modify System Settings" permission in Android 5.0/5.1 is different and more complex than in later Android versions.
 
