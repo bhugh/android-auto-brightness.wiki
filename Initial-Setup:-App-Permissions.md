@@ -39,7 +39,7 @@ If either of those things happens, you can try setting up permissions again. Go 
 
 Why is the Access Calendar permission listed when it is not needed or used by the app?
 
-<img src=https://user-images.githubusercontent.com/2321668/67361287-c4775880-f52d-11e9-8b2e-9246ac39ed23.png width=50%>
+<img src=https://user-images.githubusercontent.com/2321668/67361517-875f9600-f52e-11e9-8770-6b3ef5d858a5.png width=50%>
 
 Here is the wonky detailed explanation: 
 
