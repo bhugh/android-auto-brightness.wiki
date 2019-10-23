@@ -99,7 +99,7 @@ Disable "Monitor" and "Placeholder - Please disable" as shown.
 
 # Encounter problems?
 
-Problems you may encounter during initial installation and set up, along with solutions, are covered on a separate page.
+Problems you may encounter during initial installation and set up, along with solutions, are [covered on a separate page.](https://github.com/bhugh/android-auto-brightness/wiki/Initial-Setup:-Troubleshooting,-Problems,-and-Solutions)
 
 # You're done!
 
