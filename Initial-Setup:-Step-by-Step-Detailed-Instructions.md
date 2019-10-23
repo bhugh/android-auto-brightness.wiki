@@ -58,9 +58,17 @@ Ask Android . . . because no one else knows.
 
 ## ALTERNATE STEPS 3 & 4: Use the Android Notifications Page to disable both at once 
 
+Here is a possibly simpler way to disable both notifications at once.
+
 Go to the Welcome Screen (Settings/Check Permissions) and tap "Android Notifications Page":
 
 <img src=https://user-images.githubusercontent.com/2321668/67363336-c1329b80-f532-11e9-88b1-a023e6dbe213.png width=40%>
+
+This will take you to the Android Notifications Page for the app:
+
+<img src=https://user-images.githubusercontent.com/2321668/67363679-8bda7d80-f533-11e9-89c9-2c6bf01a96f7.png width=40%>
+
+Disable "Monitor" and "Placeholder - Please disable" as shown.
 
 
 
