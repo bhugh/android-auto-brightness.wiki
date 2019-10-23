@@ -20,7 +20,7 @@ Tap the button to allow this permission for the app.
 
 After a short wait, the app will ask for the next permission: Modify System Settings.
 
-This setting is a more advanced permission and so granting it is a bit more complicated.  The app will send you to the Android Settings Page for the app, where you can enable the permission. (If you are using an older version of Android, 5.0 or 5.1, you will see an alternate method for accessing this page--see below for details.)
+This setting is a more advanced permission and so granting it is a bit more complicated.  The app will send you to the Android Settings Page for the app, where you can enable the permission. (If you are using an older version of Android, 5.0 or 5.1, you will see an alternate method for accessing this page--see Initial Setup Troubleshooting Page for details.)
 
 <img src=https://user-images.githubusercontent.com/2321668/67362034-cd692980-f52f-11e9-8feb-57fe12580ba1.png width=50%>
 
@@ -97,11 +97,15 @@ This will take you to the Android Notifications Page for the app:
 
 Disable "Monitor" and "Placeholder - Please disable" as shown.
 
+# Encounter problems?
+
+Problems you may encounter during initial installation and set up, along with solutions, are covered on a separate page.
+
 # You're done!
 
 That was a lot of steps.  If you're comfortable using your Android device, they were probably pretty simple and straightforword.  
 
-If you're new to Android, you might be asking, Why?  
+If you're new to Android, you might be asking, Why? Why? Why is it so complicated to set up a simple app?
 
 Some of the reasons are given under section [Why is Initial Setup so Complicated?](https://github.com/bhugh/android-auto-brightness/wiki/Initial-Setup:-Overview-&-Commonly-Asked-Questions#why-is-initial-app-setup-so-complicated)
 
