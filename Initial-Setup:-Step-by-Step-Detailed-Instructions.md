@@ -20,13 +20,13 @@ Tap the button to allow this permission for the app.
 
 After a short wait, the app will ask for the next permission: Modify System Settings.
 
-This setting is a more advanced permission and so granting it is a bit more complicated.  The app will send you to the Android Settings Page for the app, where you can enable the permission. (If you are using an older version of Android, 5.0 or 5.1, you will see an alternate method for accessing this page--see Initial Setup Troubleshooting Page for details.)
+This setting is a more advanced permission and so granting it is a bit more complicated.  The app will send you to the Android Settings Page for the app, where you can enable the permission. (If you are using an older version of Android, 5.0 or 5.1, you will see an alternate method for accessing this page--see [Initial Setup Troubleshooting Page for details.)](https://github.com/bhugh/android-auto-brightness/wiki/Initial-Setup:-Troubleshooting,-Problems,-and-Solutions)
 
 <img src=https://user-images.githubusercontent.com/2321668/67362034-cd692980-f52f-11e9-8feb-57fe12580ba1.png width=50%>
 
 Once you have granted the permission, **_please use your back button to return to the Simple Auto Brightness Welcome Screen (IMPORTANT!!!)_**.
 
-If you don't use your back button, some things can go awry.  If they do, first try re-starting the app.  If that doesn't work, see instructions below.
+If you don't use your back button, some things can go awry.  If they do, first try re-starting the app.  If that doesn't work, see [troubleshooting page for solutions.](https://github.com/bhugh/android-auto-brightness/wiki/Initial-Setup:-Troubleshooting,-Problems,-and-Solutions)
 
 # STEP 3: Set up the Quick Settings Tile
 The Quick Settings Tile is the quickest, easiest way to adjust the screen brightness.  Once it is set up, it is actually easier and quick to access Simple Auto Brightness than Android's built-in brightness adjustment slider.
