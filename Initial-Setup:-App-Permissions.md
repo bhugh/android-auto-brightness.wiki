@@ -15,9 +15,11 @@ If you would like detailed step-by-step instructions and screenshots, visit the 
 
 ### Why is initial app setup so complicated?
 
-Initial setup seems a bit detailed, with many steps the user must take.  This it is because Android is now requiring users to give manual permission for certain permissions--permissions needed by Simple Auto Brightness for it basic functionality.
+Initial setup seems a bit detailed, with many steps the user must take.  Two reasons:
 
-Also, Android requires apps that run continuously (which Simple Auto Brightness _must_ do in order to regularly monitor screen brightness) to keep certain notifications active as long as the app is running.  If the notifications are not active, the app may be killed.
+1. Android is now requiring users to give manual permission for certain permissions--permissions needed by Simple Auto Brightness for it basic functionality.
+
+2. Android requires apps that run continuously (which Simple Auto Brightness _must_ do in order to regularly monitor screen brightness) to keep certain notifications active as long as the app is running.  If the notifications are not active, the app may be killed.
 
 The user can manually disable those notifications if they are not wanted--most users consider them an annoyance--but the app cannot do it.
 
