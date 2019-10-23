@@ -1,3 +1,17 @@
+## Initial app start & Welcome screen
+
+When you first start the app--or any time you have deleted the app's storage--you will be presented with the Welcome to Simple Auto Brightness page when you start the app.
+
+You can also visit this page any time via Settings/Check Permissions:
+
+<img src=https://user-images.githubusercontent.com/2321668/67361769-30a68c00-f52f-11e9-8855-497cc046d86b.png width=50%>
+
+## Step 1. Storage Permission
+
+The Welcome Screen will first ask you to accept the "Storage" Permission. This allows the app to save and re-load its settings.
+
+<img src=https://user-images.githubusercontent.com/2321668/67361895-74999100-f52f-11e9-919f-74230199e904.png width=50%>
+
 During initial setup of the app, look for a notification that says "Useless Notification - Tap to Disable. You don't need these." 
 
 Just tap that notification and then tap again to disable "Show Notifications" for it.
