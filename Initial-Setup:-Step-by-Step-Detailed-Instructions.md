@@ -1,4 +1,4 @@
-## Initial app start & Welcome screen
+# Initial app start & Welcome screen
 
 When you first start the app--or any time you have deleted the app's storage--you will be presented with the Welcome to Simple Auto Brightness page when you start the app.
 
@@ -8,7 +8,7 @@ You can also visit this page any time via Settings/Check Permissions.
 
 Below is a step-by-step detail explanation of a typical initial app setup, starting with this screen.
 
-## STEP 1. Storage Permission
+# STEP 1. Storage Permission
 
 The Welcome Screen will first ask you to accept the "Storage" Permission. This allows the app to save and re-load its settings.
 
@@ -16,7 +16,7 @@ The Welcome Screen will first ask you to accept the "Storage" Permission. This a
 
 Tap the button to allow this permission for the app.
 
-## STEP 2. Modify System Settings Permission
+# STEP 2. Modify System Settings Permission
 
 After a short wait, the app will ask for the next permission: Modify System Settings.
 
@@ -28,7 +28,7 @@ Once you have granted the permission, **_please use your back button to return t
 
 If you don't use your back button, some things can go awry.  If they do, first try re-starting the app.  If that doesn't work, see instructions below.
 
-##STEP 3: Set up the Quick Settings Tile
+# STEP 3: Set up the Quick Settings Tile
 The Quick Settings Tile is the quickest, easiest way to adjust the screen brightness.  Once it is set up, it is actually easier and quick to access Simple Auto Brightness than Android's built-in brightness adjustment slider.
 
 You can set up the Quick Settings Tile from the Welcome Screen or the Settings Screen. 
@@ -55,7 +55,7 @@ Now the tile is created, but you must manually place it where you want it.
 
 That's it! You're Quick Settings Tile is in place and ready to use.
 
-## STEP 4: Disable "Useless Notification"
+# STEP 4: Disable "Useless Notification"
 
 During initial setup of the app, look for a notification that says "Useless Notification - Tap to Disable. You don't need these."  It looks like this:
 
@@ -83,7 +83,7 @@ Why oh why is this so complicated--and why is the procedure for each notificatio
 
 Ask Android . . . because no one else knows.
 
-## ALTERNATE STEPS 4 & 5: Use the Android Notifications Page to disable both un-needed notifications at once 
+# ALTERNATE STEPS 4 & 5: Use the Android Notifications Page to disable both un-needed notifications at once 
 
 Here is a possibly simpler way to disable both notifications at once.
 
@@ -96,4 +96,12 @@ This will take you to the Android Notifications Page for the app:
 <img src=https://user-images.githubusercontent.com/2321668/67363679-8bda7d80-f533-11e9-89c9-2c6bf01a96f7.png width=40%>
 
 Disable "Monitor" and "Placeholder - Please disable" as shown.
+
+# You're done!
+
+That was a lot of steps.  If you're comfortable using your Android device, they were probably pretty simple and straightforword.  
+
+If you're new to Android, you might be asking, Why?  
+
+Some of the reasons are given under section [Why is Initial Setup so Complicated?](https://github.com/bhugh/android-auto-brightness/wiki/Initial-Setup:-Overview-&-Commonly-Asked-Questions#why-is-initial-app-setup-so-complicated)
 
