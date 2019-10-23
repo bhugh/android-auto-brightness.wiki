@@ -4,23 +4,48 @@
 
 * **Storage** - needed to save & retrieve settings. If your settings are not being retained from session to session, check that this permission is enabled.
 
-* **Calendar** - this permission is listed on the Android settings page for the app, but never actively used by the app or actively requested. Do not grant this permission - it is not needed. See below for the complete wonk details on this.
+* **Calendar** - this permission is listed on the Android settings page for the app, but never actively used by the app or actively requested. **Do not grant this permission - it is not needed.** See below for the complete wonk details on this.
 
 ## GETTING STARTED WITH THE APP: HOW TO SET PERMISSIONS
 When you first install Simple Auto Brightness, you will see the welcome screen and some popups will appear on your device, asking you to set the needed permissions.  
+
+<img src=https://user-images.githubusercontent.com/2321668/67359998-6bf28c00-f52a-11e9-90b5-809621f6b42d.png width=50%>
+
 
 If the setup and permissions didn't work properly when you first started the app, you can try again by going to the Settings Page and click button Check Permissions:
 
 <img src=https://user-images.githubusercontent.com/2321668/67358281-88d89080-f525-11e9-9d4c-24a03942b89d.png width=50%>
 
-## I CAN'T FIGURE OUT HOW TO SET THE PERMISSIONS USING NOTIFICATIONS
+If you would like detailed step-by-step instructions and screenshots, see below.
 
-## Why is the Access Calendar permission listed when it is not needed or used by the app?
+The setup seems a bit detailed, but it is because Android is now requiring users to give manual permission for certain permissions and requiring certain notifications that the user must manually disable if the notifications are not wanted--and most users do not want them.
 
-Here is the wonky detailed explanation about the Calendar Permissions issue: 
+## STEP-BY-STEP INITIAL SETUP, PERMISSIONS, AND NOTIFICATIONS
 
-_This app is made with Tasker, and the app uses a Tasker function that **could** request calendar access. So, in order to prevent malfunctions and problems, Tasker auto-includes the read/write Calendar permission on the list of possibly required permissions, along with all the others.   
+## WONKY DETAILED EXPLANATION ABOUT CALENDAR PERMISSION ISSUE
 
-Unfortunately, the app author cannot remove the request for this permission. However, Display Brightness does not actually access the Calendar and you don't need to give it this permission at all. Simple Auto Brightness will never actively ask for this permission but you will see it listed if you view the app in Android Settings. As long as you do not grant this permission, the app cannot access your calendar._
+Why is the Access Calendar permission listed when it is not needed or used by the app?
+
+Here is the wonky detailed explanation: 
+
+_This app is made with Tasker, and the app uses a very, very common Tasker function that **could** request calendar access. So, in order to prevent malfunctions and problems, Tasker auto-includes the read/write Calendar permission on the list of possibly required permissions, along with all the others.   
+
+Unfortunately, the app author cannot remove the permission from this list.
+
+However, Display Brightness does not actually access the Calendar and you don't need to give it this permission at all. Simple Auto Brightness will never actively ask for this permission but you will see it listed if you view the app in Android Settings. As long as you do not grant this permission, the app cannot access your calendar.
+
+**Background:** Under recent versions of Android, a list of permissions is included with the app.  But permission is not actually granted until the app actively begins to use the permission.  At that point, the user is prompted to grant or deny the permission.
+
+You can tell whether the app actually tries to use the permissions listed, because when it does the system will prompt you to grant or deny that permission.
+
+The author of Tasker has calculated that it is better to include the permission request in all cases, because there is the possibility that some apps made with Tasker will indeed need the permission.  And if the permission is not included on the initial request list, then those apps will malfunction.  This would be bad.
+
+On the other hand, if the app never uses the permission--as Simple Auto Brightness does not--then it will never be actively requested and no harm done.  
+
+The fact that a permission is even listed, however, makes many astute users to ask, Why?
+
+So there is the explanation for this app.  Not needed, never used, but can't be disabled by the app author until the Tasker author makes some changes._
+
+Whew, that was a long one . . . 
 
 
