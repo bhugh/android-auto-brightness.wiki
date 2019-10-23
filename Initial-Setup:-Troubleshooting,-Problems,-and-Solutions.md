@@ -1,4 +1,4 @@
-Here are some issues with initial setup of Simple Auto Brightness, along with solutions.
+Here are some issues with [initial setup](https://github.com/bhugh/android-auto-brightness/wiki/Initial-Setup:-Overview-&-Commonly-Asked-Questions) of Simple Auto Brightness, along with solutions.
 
 # 1. The app gets stuck while granting permissions
 
@@ -27,7 +27,6 @@ Granting the "Modify System Settings" permission in Android 5.0/5.1 is different
 The app has a procedure for accomplishing this built into the Welcome Screen.  That may work for you.
 
 If it doesn't, please grant the Modify Settings permission manually:
-
 
 1. Open Android Settings, tap on Apps, and then press the cog symbol in the header of the Apps screen:
 
