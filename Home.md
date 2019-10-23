@@ -2,7 +2,7 @@ Simple Auto Brightness is a small, simple app to automatically adjust display br
 
 Available as a self-standing Android app OR as a Tasker project. [Download the latest release here](https://github.com/bhugh/android-auto-brightness/releases).
 
-![simple-auto-brightness-screenshot-2019-10-18-crop](https://user-images.githubusercontent.com/2321668/67133501-b72b3880-f1d2-11e9-92fc-a808abd084da.png)
+<img src=https://user-images.githubusercontent.com/2321668/67357564-34ccac80-f523-11e9-8c56-e4131d0891fb.png width=50%>
 
 Is Android's Adaptive Screen Brightness driving you crazy?
 
