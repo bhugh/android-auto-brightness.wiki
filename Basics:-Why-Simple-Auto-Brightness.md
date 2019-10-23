@@ -5,9 +5,9 @@ Simple Auto Brightness simply reads your device's ambient light sensor and then 
 
 If it's a little too bright or dim, it's easy to [pull up the Simple Auto Brightness Screen and tweak it a little brighter or dimmer.](https://github.com/bhugh/android-auto-brightness/wiki/Basics:-How-to-Use-Simple-Auto-Brightness)
 
-If your screen is always too bright or always too dim, or the main adjustment screen doesn't give you enough range, you can go into settings and tweak the Master Brightness Adjust for your device. You can also get diagnostic messages to see what's going on with your device.
+If your screen is always too bright or always too dim, or the main adjustment screen doesn't give you enough range, you can [go into settings and tweak the Master Brightness Adjust for your device](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Master-Brightness-Adjust). You can also [set up diagnostic messages to see what's going on with your device on the settings page](https://github.com/bhugh/android-auto-brightness/wiki/Setup:-Feedback-via-notifications,-toast-messages,-and-beeps).
 
-It gives you the control of manual brightness adjustment with just a little bit of simple, reliable, automatic help.
+Simple Auto Brightness gives you the control of manual brightness adjustment with just a little bit of simple, reliable, automatic help.
 
 ## I DON'T NEED THIS!
 If Android's Adaptive Brightness works well for you, you probably don't need this app at all!
