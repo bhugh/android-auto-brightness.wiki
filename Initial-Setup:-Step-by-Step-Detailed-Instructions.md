@@ -28,7 +28,34 @@ Once you have granted the permission, **_please use your back button to return t
 
 If you don't use your back button, some things can go awry.  If they do, first try re-starting the app.  If that doesn't work, see instructions below.
 
-## STEP 3: Disable "Useless Notification"
+##STEP 3: Set up the Quick Settings Tile
+The Quick Settings Tile is the quickest, easiest way to adjust the screen brightness.  Once it is set up, it is actually easier and quick to access Simple Auto Brightness than Android's built-in brightness adjustment slider.
+
+You can set up the Quick Settings Tile from the Welcome Screen or the Settings Screen. 
+
+**Quick Settings 1. Tap "Set Up Quick Settings Tile"**.
+
+![simple-auto-brightness-quick-settings-tile-settings-page-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67154073-dd2c0800-f2ba-11e9-8cef-55c92c27bbc5.png)
+
+Now the tile is created, but you must manually place it where you want it.
+
+**Quick Settings 2. Edit your Quick Settings Tiles.**  In Android 9, you do this by swiping down from the top of the screen twice, then tapping the small pencil:
+
+![quick-settings-tile-pencil-screen-arrow](https://user-images.githubusercontent.com/2321668/67154071-d7cebd80-f2ba-11e9-86d9-e61c53ec096b.png)
+
+**Quick Settings 3. Scroll down to find the Simple Auto Brightness Quick Settings Tile.** It will look something like this:
+
+![simple-auto-brightness-quick-settings-tile-drag-tile-2019-10-18-arrow](https://user-images.githubusercontent.com/2321668/67154072-db624480-f2ba-11e9-83ab-ec70be89245e.png)
+
+**Quick Settings 4. Long-press the Quick Settings Tile to drag it up and place it where you want it.** I access the brightness setting quite often, so I place it at the very top of my Quick Tiles. When placed it will look like this (large arrow):
+
+![quick-tile-save-arrow](https://user-images.githubusercontent.com/2321668/67154151-7ad40700-f2bc-11e9-95d6-b022094c9156.png)
+
+**Quick Settings 5. Press the back arrow to save the new Quick Tile configuration (small arrow).**
+
+That's it! You're Quick Settings Tile is in place and ready to use.
+
+## STEP 4: Disable "Useless Notification"
 
 During initial setup of the app, look for a notification that says "Useless Notification - Tap to Disable. You don't need these."  It looks like this:
 
@@ -38,7 +65,7 @@ Just tap that notification and then tap again to disable "Show Notifications" fo
 
 Once you do that, you shouldn't see the "Useless Notification" again.
 
-## STEP 4 (optional): Disable "Simple Auto Brightness - enabled" Notification
+## STEP 5 (optional): Disable "Simple Auto Brightness - enabled" Notification
 
 If you swipe down from the top of your Android screen to view all notifications, you will find the "Simple Auto Brightness - enabled" notification:
 
@@ -56,7 +83,7 @@ Why oh why is this so complicated--and why is the procedure for each notificatio
 
 Ask Android . . . because no one else knows.
 
-## ALTERNATE STEPS 3 & 4: Use the Android Notifications Page to disable both at once 
+## ALTERNATE STEPS 4 & 5: Use the Android Notifications Page to disable both un-needed notifications at once 
 
 Here is a possibly simpler way to disable both notifications at once.
 
@@ -70,10 +97,3 @@ This will take you to the Android Notifications Page for the app:
 
 Disable "Monitor" and "Placeholder - Please disable" as shown.
 
-
-
-
-
-Because of the way Simple Auto Brightness works (it continually runs in the background to control your screen brightness) "Useless Notification" and the loud noise and buzz it makes are required by the Android system. They want you to _know_ when an app is continually running in the background--which is, of course, the whole purpose of Simple Auto Brightness. 
-
-But if you disable this notification it won't be displayed or bother you again. 
